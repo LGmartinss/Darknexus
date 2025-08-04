@@ -5,6 +5,10 @@ git clone https://github.com/LGmartinss/Darknexus.git
 
 cd Darknexus
 
-chmod +x *.sh  # Dá permissão de execução
+chmod +x *.sh  
 
-./darknexus.sh  #Sureal do ecução
+./darknexus.sh  
+
+
+
+** valew Galera !! **
